@@ -17,7 +17,7 @@ window.PORTFOLIO = {
       "real-time RTOS applications"
     ],
     tagline: "Firmware. Research. AI. Built to ship.",
-    bio: `Embedded Software Engineer and Research Scholar with 2+ years of industry experience in firmware development, Linux-based systems, and protocol integration for IP camera platforms. Pursuing Integrated M.Tech + Ph.D. in Biomedical Instrumentation & AI at AcSIR (CSIR-CSIO), focusing on Terahertz-based diagnostic imaging.`,
+    bio: `Embedded Software Engineer and Research Scholar with 2+ years of industry experience in firmware development, Linux-based systems, and protocol integration for IP camera platforms. Completed M.Tech in Advanced Instrumentation and now pursuing a Ph.D. (Integrated Dual Degree Programme) at AcSIR / CSIR-CSIO, focusing on Terahertz-based diagnostic imaging.`,
     email: "yvashishtha04@gmail.com",
     github: "https://github.com/Yavkrit",
     linkedin: "https://www.linkedin.com/in/yavkrit-vashishtha-50819b286",
@@ -32,18 +32,19 @@ window.PORTFOLIO = {
   experience: [
     {
       id: "csir_csio",
-      role: "Research Scholar — Integrated M.Tech + Ph.D.",
+      role: "Doctoral Research Scholar — Ph.D. (IDDP)",
       company: "CSIR-CSIO / AcSIR New Delhi",
       shortName: "CSIR-CSIO",
       period: "Jan 2025 – Present",
       location: "Chandigarh, India",
       type: "Research",
-      description: `Pursuing an Integrated Dual Degree Programme (M.Tech + Ph.D.) in Biomedical Instrumentation, AI & Embedded Systems at CSIR-CSIO — one of India's premier scientific research organisations. Research is focused on non-invasive diagnostic imaging using Terahertz radiation, combined with AI-driven analytics pipelines.`,
+      description: `Completed the M.Tech (Advanced Instrumentation) stage of the Integrated Dual Degree Programme and now pursuing the Ph.D. in Biomedical Instrumentation, AI & Embedded Systems at CSIR-CSIO — one of India's premier scientific research organisations. Research is focused on non-invasive diagnostic imaging using Terahertz radiation, combined with AI-driven analytics pipelines.`,
       highlights: [
         "Designing THz-based non-invasive diagnostic imaging systems for biomedical applications",
         "Architecting embedded sensor networks and AI-driven analytics pipelines for THz signal acquisition",
         "Developing deep learning algorithms (TensorFlow/PyTorch) for biomedical data modelling and anomaly detection",
-        "DAC-1 Doctoral Advisory Committee review successfully completed — June 2026"
+        "DAC-1 Doctoral Advisory Committee review successfully completed — June 2026",
+        "M.Tech in Advanced Instrumentation completed — 2026"
       ],
       technologies: ["Python", "TensorFlow", "PyTorch", "OpenCV", "THz Imaging", "Signal Processing", "Embedded Systems", "C++", "MATLAB"],
       supervisor: "Dr. Naveen Sharma (Senior Scientist, CSIR-CSIO; Professor, AcSIR)"
@@ -90,11 +91,20 @@ window.PORTFOLIO = {
   // ── EDUCATION ─────────────────────────────────────────────
   education: [
     {
-      degree: "Integrated M.Tech + Ph.D. — Biomedical Instrumentation, AI & Embedded Systems",
+      degree: "Ph.D. — Biomedical Instrumentation, AI & Embedded Systems",
       institution: "Academy of Scientific and Innovative Research (AcSIR) / CSIR-CSIO",
-      period: "Jan 2025 – Present",
+      period: "2026 – Present",
       location: "Chandigarh, India",
+      status: "In progress",
       details: "Integrated Dual Degree Programme (IDDP) · Supervisor: Dr. Naveen Sharma"
+    },
+    {
+      degree: "M.Tech — Advanced Instrumentation",
+      institution: "Academy of Scientific and Innovative Research (AcSIR) / CSIR-CSIO",
+      period: "Jan 2025 – 2026",
+      location: "Chandigarh, India",
+      status: "Completed",
+      details: "Completed as part of the Integrated Dual Degree Programme (IDDP)"
     },
     {
       degree: "B.Tech — Electronics & Communication Engineering",
@@ -428,6 +438,7 @@ window.PORTFOLIO = {
     { year: "2023", event: "B.Tech Graduation", detail: "Graduated from CHARUSAT with CGPA 8.69. Joined eInfochips.", type: "education" },
     { year: "2023–25", event: "Embedded Software Engineer — eInfochips", detail: "Firmware for PTZ cameras & multi-sensor platforms. ONVIF/SUNAPI, STM32, RTOS, Yocto, Linux.", type: "work" },
     { year: "2025", event: "Joined CSIR-CSIO as IDDP Scholar", detail: "Began Integrated M.Tech + Ph.D. at AcSIR under Dr. Naveen Sharma. THz + AI research.", type: "education" },
-    { year: "2026", event: "DAC-1 Successfully Cleared", detail: "Doctoral Advisory Committee Review 1 for THz biomedical imaging research. Chandigarh.", type: "milestone" }
+    { year: "2026", event: "DAC-1 Successfully Cleared", detail: "Doctoral Advisory Committee Review 1 for THz biomedical imaging research. Chandigarh.", type: "milestone" },
+    { year: "2026", event: "M.Tech Completed — Advanced Instrumentation", detail: "Completed the M.Tech stage of the IDDP at AcSIR / CSIR-CSIO; Ph.D. continues.", type: "education" }
   ]
 };
