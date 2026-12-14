@@ -1,414 +1,349 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Yavkrit Vashishtha — Embedded Software Engineer & Research Scholar</title>
-<meta name="description" content="Portfolio of Yavkrit Vashishtha — Embedded Software Engineer & PhD Scholar at CSIR-CSIO. Expert in firmware, ONVIF, Linux, THz imaging, and AI.">
+<meta name="description" content="Yavkrit Vashishtha — Embedded Software Engineer and PhD Scholar at CSIR-CSIO. Firmware, ONVIF/SUNAPI, Linux/RTOS, and AI-driven sub-THz biomedical imaging.">
+<meta name="author" content="Yavkrit Vashishtha">
+<meta name="theme-color" content="#08090b">
+<link rel="canonical" href="https://www.yavkrit.in/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.yavkrit.in/">
+<meta property="og:title" content="Yavkrit Vashishtha — Embedded Systems & THz Research">
+<meta property="og:description" content="Firmware engineer turned doctoral researcher. Embedded camera platforms, Linux/RTOS, and AI-assisted sub-THz imaging at CSIR-CSIO.">
+<meta property="og:image" content="https://www.yavkrit.in/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.yavkrit.in/og-image.jpg">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/v2/portrait-hero-1000.webp" fetchpriority="high">
 
-<!-- PDF.js for certificate thumbnail rendering — deferred -->
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
-
-<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('yv-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+    document.documentElement.classList.add('js');
+  })();
+</script>
+<link rel="stylesheet" href="css/v2.css">
 </head>
 <body>
 
-<!-- ══ LOADER ══════════════════════════════════════════════ -->
-<div id="loader">
-  <div class="loader-inner">
-    <div class="loader-ring"></div>
-    <div class="loader-text">
-      <span class="loader-name">YV</span>
-      <span class="loader-status">Initializing Experience</span>
-    </div>
-  </div>
-  <div class="loader-progress-bar"><div id="loader-bar"></div></div>
-</div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
-<!-- ══ CURSOR ══════════════════════════════════════════════ -->
-<div id="cursor"></div>
-<div id="cursor-follower"></div>
+<!-- ═════════ NAV ═════════ -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Yavkrit Vashishtha — home">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+      <rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-opacity=".25"/>
+      <path d="M6 18 Q 9 18 10.5 13 T 15 13 T 19.5 18 T 26 14" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-name">Yavkrit<span class="brand-dim"> Vashishtha</span></span>
+  </a>
 
-<!-- ══ NAV ═════════════════════════════════════════════════ -->
-<nav id="nav">
-  <button class="nav-brand" id="nav-brand" aria-label="Scroll to contact">
-    <span class="nav-initials">YV</span>
-    <span class="nav-dot"></span>
-  </button>
-  <ul class="nav-links">
-    <li><a href="#know-about-me" data-nav>Know About Me</a></li>
-    <li><a href="#about" data-nav>About</a></li>
-    <li><a href="#experience" data-nav>Experience</a></li>
-    <li><a href="#projects" data-nav>Projects</a></li>
-    <li><a href="#research" data-nav>Research</a></li>
-    <li><a href="#skills" data-nav>Skills</a></li>
-    <li><a href="#certificates" data-nav>Certifications</a></li>
-    <li><a href="#contact" data-nav>Contact</a></li>
-  </ul>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#research">Research</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
   <div class="nav-actions">
-    <button id="theme-toggle" class="theme-toggle-btn" title="Toggle light / dark mode" aria-label="Toggle colour theme">
-      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-        <circle cx="12" cy="12" r="4.5"/>
-        <line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/>
-        <line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>
-        <line x1="4.93" y1="4.93" x2="6.83" y2="6.83"/><line x1="17.17" y1="17.17" x2="19.07" y2="19.07"/>
-        <line x1="4.93" y1="19.07" x2="6.83" y2="17.17"/><line x1="17.17" y1="6.83" x2="19.07" y2="4.93"/>
-      </svg>
-      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-      </svg>
+    <button class="icon-btn" id="theme-toggle" aria-label="Switch colour theme">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></svg>
     </button>
-    <a href="https://github.com/Yavkrit" target="_blank" class="nav-github-btn" aria-label="GitHub profile">
-      <svg viewBox="0 0 20 20" fill="currentColor" width="15" height="15"><path d="M10 0C4.477 0 0 4.477 0 10c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.087.636-1.337-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0110 4.836a9.578 9.578 0 012.504.336c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C17.138 18.163 20 14.418 20 10 20 4.477 15.523 0 10 0z"/></svg>
-      GitHub
-    </a>
-    <a href="assets/resume.pdf" target="_blank" class="btn-outline-sm">Resume ↓</a>
-    <button class="hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
+    <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-sm">Résumé</a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
     </button>
   </div>
-</nav>
+</header>
 
-<div class="mobile-menu" id="mobile-menu">
-  <ul>
-    <li><a href="#know-about-me" class="mobile-link">Know About Me</a></li>
-    <li><a href="#about" class="mobile-link">About</a></li>
-    <li><a href="#experience" class="mobile-link">Experience</a></li>
-    <li><a href="#projects" class="mobile-link">Projects</a></li>
-    <li><a href="#research" class="mobile-link">Research</a></li>
-    <li><a href="#skills" class="mobile-link">Skills</a></li>
-    <li><a href="#certificates" class="mobile-link">Certifications</a></li>
-    <li><a href="#contact" class="mobile-link">Contact</a></li>
-  </ul>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#about"><i>01</i>About</a>
+    <a href="#experience"><i>02</i>Experience</a>
+    <a href="#work"><i>03</i>Work</a>
+    <a href="#research"><i>04</i>Research</a>
+    <a href="#skills"><i>05</i>Skills</a>
+    <a href="#contact"><i>06</i>Contact</a>
+  </nav>
+  <div class="menu-foot">
+    <a href="mailto:yvashishtha04@gmail.com">yvashishtha04@gmail.com</a>
+    <a href="assets/resume.pdf" target="_blank" rel="noopener">Download résumé ↗</a>
+  </div>
 </div>
 
-<!-- ══ HERO ════════════════════════════════════════════════ -->
-<section id="hero">
-  <div id="hero-sticky">
+<main id="main">
 
-    <!-- CSS dot-grid background (replaces Three.js) -->
-    <div class="hero-dot-grid"></div>
+<!-- ═════════ HERO ═════════ -->
+<section class="hero" id="top">
+  <canvas class="hero-wave" id="hero-wave" aria-hidden="true"></canvas>
 
-    <!-- Aurora layer -->
-    <div class="hero-aurora"></div>
-
-    <!-- Scanlines texture (very subtle) -->
-    <div class="hero-scanlines"></div>
-
-    <!-- Portrait -->
-    <div class="hero-portrait-wrap" id="hero-portrait-wrap">
-      <img id="hero-portrait-main" src="images/portrait_1.png"
-           alt="Yavkrit Vashishtha" class="hero-portrait-img" loading="eager">
-      <img id="hero-portrait-tech" src="images/portrait_tech.png.png"
-           alt="" class="hero-portrait-img hero-portrait-tech" aria-hidden="true" loading="lazy">
-      <div class="hero-portrait-glow" id="hero-portrait-glow"></div>
-
-      <!-- Simplified aura — one halo ring + one chase arc + static brackets -->
-      <svg id="hero-aura-svg" class="hero-aura-svg"
-           viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg"
-           preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-        <ellipse class="aura-halo-main"  cx="200" cy="110" rx="76" ry="21"/>
-        <ellipse class="aura-halo-chase" cx="200" cy="110" rx="76" ry="21"/>
-        <path class="aura-corner" d="M100 92 L68 92 L68 136"/>
-        <path class="aura-corner" d="M300 92 L332 92 L332 136"/>
-      </svg>
-
-      <div class="hero-overlay-bottom"></div>
-      <div class="hero-overlay-sides"></div>
+  <div class="hero-inner">
+   <div class="hero-main">
+    <div class="hero-meta">
+      <span class="status"><span class="pulse"></span>Open to research collaborations</span>
+      <span class="mono dim">CSIR-CSIO · Chandigarh, IN</span>
     </div>
 
-    <!-- Depth vignette -->
-    <div class="hero-vignette"></div>
+    <h1 class="hero-title" aria-label="Yavkrit Vashishtha">
+      <span class="line"><span>Yavkrit</span></span>
+      <span class="line"><span>Vashishtha<em class="accent-dot">.</em></span></span>
+    </h1>
 
-    <!-- Radar scan beam — one-shot on entry -->
-    <div class="hero-scanbeam" id="hero-scanbeam"></div>
-
-    <!-- Hero text content -->
-    <div class="hero-content" id="hero-content">
-      <div class="hero-label" id="hero-label">EMBEDDED SYSTEMS · DOCTORAL RESEARCHER · CSIR-CSIO</div>
-      <h1 class="hero-name" id="hero-name">
-        <span class="hero-first" id="hero-first">Yavkrit</span>
-        <span class="hero-last" id="hero-last">Vashishtha</span>
-      </h1>
-      <div class="hero-role-wrap" id="hero-role-wrap">
-        <span class="hero-role-prefix">I engineer</span>
-        <span class="hero-role-cycle" id="role-cycle">firmware systems</span>
+      <div class="hero-copy">
+        <p class="hero-lede">
+          Embedded engineer turned doctoral researcher. I build
+          <span class="serif">firmware that ships</span> and
+          <span class="serif">imaging systems that see</span> what light can’t.
+        </p>
+        <p class="hero-roles mono" aria-live="polite">
+          <span class="dim">Currently engineering&nbsp;</span><span class="role" id="role">firmware systems</span><span class="caret"></span>
+        </p>
+        <div class="hero-cta">
+          <a href="#work" class="btn btn-accent">View selected work <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
       </div>
-      <p class="hero-tagline" id="hero-tagline">eInfochips · Arrow Electronics · CSIR-CSIO · AcSIR New Delhi</p>
-      <div class="hero-cta" id="hero-cta">
-        <a href="#projects" class="btn-primary hero-btn-primary">
-          <span>View Case Studies</span>
-          <span class="hero-arrow">→</span>
-        </a>
-        <a href="https://github.com/Yavkrit" target="_blank" class="btn-ghost hero-gh-btn">
-          <svg viewBox="0 0 20 20" fill="currentColor" width="15" height="15" style="flex-shrink:0"><path d="M10 0C4.477 0 0 4.477 0 10c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.087.636-1.337-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0110 4.836a9.578 9.578 0 012.504.336c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C17.138 18.163 20 14.418 20 10 20 4.477 15.523 0 10 0z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
+   </div>
 
-    <!-- Vertical progress bar -->
-    <div class="hero-progress" id="hero-progress">
-      <div class="hero-prog-fill" id="hero-prog-fill"></div>
-    </div>
-
-    <!-- Scroll indicator -->
-    <div class="scroll-indicator">
-      <div class="scroll-line"></div>
-      <span>SCROLL</span>
-    </div>
-
+      <figure class="scan" id="scan" aria-label="Portrait of Yavkrit Vashishtha">
+        <img class="scan-base" src="images/v2/portrait-hero-1000.webp"
+             srcset="images/v2/portrait-hero-600.webp 600w, images/v2/portrait-hero-1000.webp 1000w"
+             sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1502"
+             alt="Yavkrit Vashishtha" fetchpriority="high">
+        <img class="scan-alt" src="images/v2/portrait-tech-1000.webp"
+             srcset="images/v2/portrait-tech-600.webp 600w, images/v2/portrait-tech-1000.webp 1000w"
+             sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1502"
+             alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span class="scan-line" aria-hidden="true"></span>
+        <span class="scan-corners" aria-hidden="true"></span>
+        <figcaption class="scan-readout mono" aria-hidden="true">
+          <span>SUB-THz SCAN</span><span id="scan-val">0.000</span>
+        </figcaption>
+      </figure>
   </div>
+
+  <a href="#about" class="scroll-cue mono" aria-label="Scroll to About">
+    <span>Scroll</span><span class="scroll-cue-line"></span>
+  </a>
 </section>
 
-<!-- ══ KNOW ABOUT ME — full-screen cinematic intro video ═══════ -->
-<section id="know-about-me" class="kam-section">
-  <video id="kam-video" class="kam-video" playsinline preload="auto" loop>
-    <source src="assets/Video.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-  <div class="kam-top-scrim" aria-hidden="true"></div>
-  <div class="kam-label-overlay">
-    <span class="kam-label-text">Know About Me</span>
+<!-- ═════════ MARQUEE ═════════ -->
+<div class="marquee" aria-label="Organisations I have worked with">
+  <div class="marquee-track">
+    <span>eInfochips</span><i>✦</i><span>Arrow Electronics</span><i>✦</i><span>CSIR-CSIO</span><i>✦</i><span>AcSIR New Delhi</span><i>✦</i><span>Hanwha Vision</span><i>✦</i><span>Honeywell</span><i>✦</i><span>vivo / DBG</span><i>✦</i><span>CHARUSAT</span><i>✦</i>
+    <span aria-hidden="true">eInfochips</span><i>✦</i><span aria-hidden="true">Arrow Electronics</span><i>✦</i><span aria-hidden="true">CSIR-CSIO</span><i>✦</i><span aria-hidden="true">AcSIR New Delhi</span><i>✦</i><span aria-hidden="true">Hanwha Vision</span><i>✦</i><span aria-hidden="true">Honeywell</span><i>✦</i><span aria-hidden="true">vivo / DBG</span><i>✦</i><span aria-hidden="true">CHARUSAT</span><i>✦</i>
   </div>
-  <button class="kam-play-btn" id="kam-play-btn" aria-label="Play introduction video">
-    <svg class="kam-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4l15 8-15 8V4z"/></svg>
-    <svg class="kam-pause-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16"/><rect x="14" y="4" width="5" height="16"/></svg>
-  </button>
-</section>
+</div>
 
-<!-- ══ ABOUT ════════════════════════════════════════════════ -->
-<section id="about" class="section">
-  <div class="container">
-    <div class="section-label">01 / About</div>
-    <h2 class="section-title reveal-text">The Story<br><em>Behind the Engineer</em></h2>
+<!-- ═════════ ABOUT ═════════ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(01)</span>
+      <h2 class="sec-title">About</h2>
+    </header>
+
+    <p class="statement" data-reveal>
+      I spent two years writing production firmware for professional IP cameras used by
+      <span class="hl">tier&#8209;1 security brands</span>. Now I’m applying that same
+      engineering discipline to <span class="serif">sub-terahertz imaging</span> — building
+      AI-assisted, non-contact diagnostics that work across every skin tone.
+    </p>
 
     <div class="about-grid">
-      <div class="about-portrait-col">
-        <div class="about-portrait-frame" id="about-frame">
-          <img src="images/portrait_2.png" alt="Yavkrit Vashishtha" class="about-portrait">
-          <div class="about-portrait-glow"></div>
-          <div class="about-portrait-tag">
-            <span class="tag-role">Research Engineer</span>
-            <span class="tag-loc">
-              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" width="10" height="10" style="display:inline;vertical-align:middle;margin-right:3px"><path d="M6 1C4.34 1 3 2.34 3 4c0 2.5 3 7 3 7s3-4.5 3-7c0-1.66-1.34-3-3-3z"/><circle cx="6" cy="4" r="1.2"/></svg>
-              Chandigarh, India
-            </span>
-          </div>
+      <figure class="about-photo" data-reveal>
+        <img src="images/v2/portrait-about-1000.webp"
+             srcset="images/v2/portrait-about-600.webp 600w, images/v2/portrait-about-1000.webp 1000w"
+             sizes="(max-width: 900px) 90vw, 34vw" width="1000" height="1502"
+             alt="Yavkrit Vashishtha, portrait" loading="lazy" decoding="async">
+        <figcaption class="mono"><span>Research Engineer</span><span>Chandigarh, IN</span></figcaption>
+      </figure>
+
+      <div class="about-body">
+        <div class="stats" data-reveal>
+          <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>
+          <div class="stat"><b data-count="8.69" data-decimals="2">8.69</b><span>B.Tech CGPA</span></div>
+          <div class="stat"><b data-count="4">4</b><span>ONVIF profiles implemented</span></div>
+          <div class="stat"><b>DAC‑1</b><span>PhD milestone cleared</span></div>
         </div>
 
-        <div class="about-stats">
-          <div class="stat-card"><span class="stat-num">2+</span><span class="stat-label">Years Industry</span></div>
-          <div class="stat-card"><span class="stat-num">8.69</span><span class="stat-label">B.Tech CGPA</span></div>
-          <div class="stat-card"><span class="stat-num">DAC‑1</span><span class="stat-label">PhD Milestone</span></div>
-          <div class="stat-card"><span class="stat-num">6+</span><span class="stat-label">Certifications</span></div>
-        </div>
-      </div>
-
-      <div class="about-content-col">
-        <p class="about-lead">I'm an <strong>Embedded Software Engineer and Research Scholar</strong> with 2+ years of industry experience in firmware development, Linux-based systems, and protocol integration for professional IP camera platforms.</p>
-
-        <p>At <strong>eInfochips (Arrow Electronics)</strong>, I developed production-grade firmware for PTZ and multi-sensor IP cameras, implemented ONVIF/SUNAPI-compliant protocol stacks, built RESTful API integrations, and wrote low-level peripheral drivers on STM32 microcontrollers using Yocto and ARM cross-compilation.</p>
-
-        <p>Now at <strong>CSIR-CSIO, Chandigarh</strong>, I'm pursuing an Integrated M.Tech + Ph.D. at AcSIR, applying AI and deep learning to build novel non-contact biomedical imaging systems using Terahertz radiation — research at the frontier of instrumentation science.</p>
-
-        <div class="about-highlights">
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><rect x="4" y="4" width="8" height="8" rx="1"/><path d="M6 1v2M10 1v2M6 13v2M10 13v2M1 6h2M1 10h2M13 6h2M13 10h2"/></svg>
-            Embedded Firmware
-          </div>
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="8" cy="8" r="2"/><path d="M4.5 12a5 5 0 0 1 0-8"/><path d="M11.5 4a5 5 0 0 1 0 8"/><path d="M2 14a8 8 0 0 1 0-12"/><path d="M14 2a8 8 0 0 1 0 12"/></svg>
-            ONVIF / SUNAPI
-          </div>
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2.5"/><line x1="8" y1="2.5" x2="8" y2="5.5"/><line x1="8" y1="10.5" x2="8" y2="13.5"/><line x1="2.5" y1="8" x2="5.5" y2="8"/><line x1="10.5" y1="8" x2="13.5" y2="8"/></svg>
-            THz Imaging Research
-          </div>
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="3" cy="4" r="1.5"/><circle cx="3" cy="12" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="8" cy="14" r="1.5"/><circle cx="13" cy="8" r="1.5"/><line x1="4.4" y1="4.6" x2="6.6" y2="2.8"/><line x1="4.4" y1="4.6" x2="6.6" y2="7.4"/><line x1="4.4" y1="11.4" x2="6.6" y2="8.6"/><line x1="4.4" y1="11.4" x2="6.6" y2="13.2"/><line x1="9.4" y1="2.8" x2="11.6" y2="7.4"/><line x1="9.4" y1="8" x2="11.6" y2="8"/><line x1="9.4" y1="13.2" x2="11.6" y2="8.6"/></svg>
-            AI / Deep Learning
-          </div>
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="14" height="12" rx="2"/><path d="M4 7l2.5 2.5L4 12"/><path d="M9.5 12h2.5"/></svg>
-            Linux / RTOS
-          </div>
-          <div class="highlight-chip">
-            <svg class="chip-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M1 8c1.5-3.5 4-5 7-5s5.5 1.5 7 5c-1.5 3.5-4 5-7 5s-5.5-1.5-7-5z"/><circle cx="8" cy="8" r="2"/></svg>
-            Computer Vision
-          </div>
+        <div class="prose" data-reveal>
+          <p>At <strong>eInfochips (an Arrow Electronics company)</strong> I implemented ONVIF Profiles S, G, T and M and SUNAPI-compliant stacks for PTZ and multi-sensor cameras in C++ on Linux, wrote STM32 peripheral drivers inside Yocto-built BSPs, and integrated REST APIs with video-management systems.</p>
+          <p>Today I’m pursuing an <strong>Integrated M.Tech + Ph.D. at AcSIR, CSIR-CSIO</strong> under Dr. Naveen Sharma — designing a compact sub-THz imaging pipeline with deep-learning enhancement for biomedical skin analysis.</p>
         </div>
 
-        <div class="about-edu" id="about-edu"></div>
+        <ol class="path" id="timeline" data-reveal aria-label="Career timeline"></ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ EXPERIENCE — Split Layout ════════════════════════════ -->
-<section id="experience" class="section section-dark">
-  <div class="container">
-    <div class="section-label">02 / Experience</div>
-    <h2 class="section-title reveal-text">Where I've<br><em>Made an Impact</em></h2>
-    <div class="exp-split" id="exp-split">
-      <!-- Left: nav panel — populated by JS -->
-      <div class="exp-nav-panel" id="exp-nav-panel"></div>
-      <!-- Right: detail panel — populated by JS -->
-      <div class="exp-detail-panel" id="exp-detail-panel"></div>
+<!-- ═════════ INTRO VIDEO ═════════ -->
+<section class="section section-tight" id="intro">
+  <div class="wrap">
+    <div class="film" data-reveal>
+      <video id="film-video" playsinline preload="metadata" src="assets/Video.mp4#t=0.6" aria-label="Video introduction by Yavkrit"></video>
+      <div class="film-veil"></div>
+      <button class="film-play" id="film-play" aria-label="Play introduction video">
+        <span class="film-play-ring"></span>
+        <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+      <div class="film-label">
+        <span class="mono">Intro video</span>
+        <span class="film-title">In my own <span class="serif">words.</span></span>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ══ PROJECTS ══════════════════════════════════════════════ -->
-<section id="projects" class="section">
-  <div class="container">
-    <div class="section-label">03 / Projects</div>
-    <h2 class="section-title reveal-text">Engineering<br><em>Deep Dives</em></h2>
-    <p class="section-sub">Every project is a complete case study — problem, solution, architecture, outcomes.</p>
-    <div class="projects-grid" id="projects-grid"></div>
+<!-- ═════════ EXPERIENCE ═════════ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(02)</span>
+      <h2 class="sec-title">Experience</h2>
+      <p class="sec-sub">From the production line, to production firmware, to the research lab.</p>
+    </header>
+    <div class="xp" id="xp-list"></div>
   </div>
 </section>
 
-<!-- Project Modal -->
-<div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true">
-  <div class="modal-container">
-    <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
-    <div class="modal-content" id="modal-content"></div>
-  </div>
-</div>
+<!-- ═════════ WORK ═════════ -->
+<section class="section" id="work">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(03)</span>
+      <h2 class="sec-title">Selected work</h2>
+      <p class="sec-sub">Each project is a full case study — problem, approach, architecture, outcome.</p>
+    </header>
+    <div class="work" id="work-list"></div>
 
-<!-- ══ RESEARCH ══════════════════════════════════════════════ -->
-<section id="research" class="section section-dark">
-  <div class="container">
-    <div class="section-label">04 / Research</div>
-    <h2 class="section-title reveal-text">Doctoral Research<br><em>at CSIR-CSIO</em></h2>
-    <div class="research-hero-card" id="research-hero-card"></div>
+    <h3 class="sub-head mono" data-reveal>Data science capstones</h3>
+    <div class="caps" id="caps-list"></div>
   </div>
 </section>
 
-<!-- ══ SKILLS ════════════════════════════════════════════════ -->
-<section id="skills" class="section">
-  <div class="container">
-    <div class="section-label">05 / Skills</div>
-    <h2 class="section-title reveal-text">Technical<br><em>Arsenal</em></h2>
-    <div class="skills-outer" id="skills-outer"></div>
+<!-- ═════════ RESEARCH ═════════ -->
+<section class="section section-ink" id="research">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(04)</span>
+      <h2 class="sec-title">Research</h2>
+    </header>
+    <div class="research" id="research-block"></div>
   </div>
 </section>
 
-<!-- ══ CERTIFICATES ══════════════════════════════════════════ -->
-<section id="certificates" class="section section-dark">
-  <div class="container">
-    <div class="section-label">06 / Certifications</div>
-    <h2 class="section-title reveal-text">Credentials &<br><em>Certifications</em></h2>
-    <p class="section-sub">Click any certificate to view the full PDF.</p>
-    <div class="certs-grid" id="certs-grid"></div>
+<!-- ═════════ SKILLS ═════════ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(05)</span>
+      <h2 class="sec-title">Toolkit</h2>
+      <p class="sec-sub">Comfortable from the register map up to the model weights.</p>
+    </header>
+    <div class="skills" id="skills-grid"></div>
+
+    <h3 class="sub-head mono" data-reveal>Certifications</h3>
+    <ul class="certs" id="certs-list"></ul>
   </div>
 </section>
 
-<!-- Certificate PDF Viewer Modal -->
-<div id="cert-modal" class="modal-overlay">
-  <div class="modal-container cert-modal-inner">
-    <button class="modal-close" id="cert-modal-close">✕</button>
-    <div class="modal-content" id="cert-modal-content"></div>
-  </div>
-</div>
+<!-- ═════════ CONTACT ═════════ -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num mono">(06)</span>
+      <h2 class="sec-title">Contact</h2>
+    </header>
 
-<!-- ══ CONTACT ════════════════════════════════════════════════ -->
-<section id="contact" class="section">
-  <div class="container">
-    <div class="section-label">07 / Contact</div>
-    <h2 class="section-title reveal-text">Let's Build<br><em>Something Great</em></h2>
-    <p class="section-sub">Research collaborations, engineering opportunities, or just a conversation — I'm open to all.</p>
+    <h3 class="contact-big" data-reveal>
+      Let’s build something <span class="serif">precise.</span>
+    </h3>
 
     <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-card">
-          <a href="mailto:yvashishtha04@gmail.com" class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="4" width="20" height="16" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M2 7.5L10.755 13.17a2.25 2.25 0 002.49 0L22 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <div><div class="ci-label">Email</div><div class="ci-val">yvashishtha04@gmail.com</div></div>
-          </a>
-          <a href="https://www.linkedin.com/in/yavkrit-vashishtha-50819b286" target="_blank" class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M7 10v7M7 7v.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/><path d="M11 17v-4c0-1.657 1.343-3 3-3s3 1.343 3 3v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M11 10v7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-            </div>
-            <div><div class="ci-label">LinkedIn</div><div class="ci-val">yavkrit-vashishtha</div></div>
-          </a>
-          <a href="https://github.com/Yavkrit" target="_blank" class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.155-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.087.636-1.337-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <div><div class="ci-label">GitHub</div><div class="ci-val">github.com/Yavkrit</div></div>
-          </a>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.686 2 6 4.686 6 8c0 5.25 6 14 6 14s6-8.75 6-14c0-3.314-2.686-6-6-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="8" r="2.25" stroke="currentColor" stroke-width="1.5"/></svg>
-            </div>
-            <div><div class="ci-label">Location</div><div class="ci-val">Chandigarh, India</div></div>
-          </div>
-        </div>
-
-        <a href="assets/resume.pdf" target="_blank" class="resume-download-btn">
-          <span class="rd-icon">↓</span>
-          <span>Download Resume (PDF)</span>
-        </a>
-      </div>
-
-      <div class="contact-form-col">
-        <form id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="f-name">Full Name *</label>
-              <input type="text" id="f-name" name="name" placeholder="Your name" required>
-            </div>
-            <div class="form-group">
-              <label for="f-email">Email Address *</label>
-              <input type="email" id="f-email" name="email" placeholder="your@email.com" required>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="f-subject">Subject *</label>
-            <input type="text" id="f-subject" name="subject" placeholder="Research collaboration / Opportunity / Hello" required>
-          </div>
-          <div class="form-group">
-            <label for="f-message">Message *</label>
-            <textarea id="f-message" name="message" rows="6" placeholder="Tell me about your project, collaboration idea, or opportunity..." required></textarea>
-          </div>
-          <button type="submit" class="btn-primary btn-full" id="form-submit">
-            <span id="submit-text">Send Message</span>
-            <span id="submit-loader" style="display:none">Sending…</span>
+      <div class="contact-side" data-reveal>
+        <p class="muted">Research collaborations, embedded-systems roles, or a conversation about THz imaging — my inbox is open.</p>
+        <div class="email-row">
+          <a class="email-link" href="mailto:yvashishtha04@gmail.com">yvashishtha04@gmail.com</a>
+          <button class="icon-btn" id="copy-email" aria-label="Copy email address" data-email="yvashishtha04@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
           </button>
-          <div id="form-feedback" class="form-feedback"></div>
-        </form>
+          <span class="copied mono" id="copied" role="status"></span>
+        </div>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/yavkrit-vashishtha-50819b286" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/Yavkrit" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span aria-hidden="true">↗</span></a></li>
+        </ul>
       </div>
+
+      <form class="form" id="contact-form" novalidate data-reveal>
+        <div class="field">
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required>
+          <label for="f-name">Your name</label>
+        </div>
+        <div class="field">
+          <input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required>
+          <label for="f-email">Email address</label>
+        </div>
+        <div class="field">
+          <input id="f-subject" name="subject" type="text" placeholder=" ">
+          <label for="f-subject">Subject <span class="dim">(optional)</span></label>
+        </div>
+        <div class="field">
+          <textarea id="f-message" name="message" rows="5" placeholder=" " required></textarea>
+          <label for="f-message">Message</label>
+        </div>
+        <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-accent btn-wide" id="f-submit">
+          <span class="lbl">Send message</span><span aria-hidden="true">→</span>
+        </button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
 
-<!-- ══ FOOTER ═════════════════════════════════════════════════ -->
-<footer id="footer">
-  <div class="footer-inner">
-    <div class="footer-brand">YV</div>
-    <div class="footer-links">
-      <a href="https://github.com/Yavkrit" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/yavkrit-vashishtha-50819b286" target="_blank">LinkedIn</a>
-      <a href="mailto:yvashishtha04@gmail.com">Email</a>
-    </div>
-    <div class="footer-copy">© 2026 Yavkrit Vashishtha · Built with precision & passion</div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="footer-name">Yavkrit Vashishtha</span>
+    <span class="mono dim">© <span id="year">2026</span> · Designed &amp; engineered with care</span>
+    <a href="#top" class="mono to-top">Back to top ↑</a>
   </div>
 </footer>
 
-<script src="data/portfolio-data.js"></script>
-<script src="js/hero.js"></script>
-<script src="js/render.js"></script>
-<script src="js/animations.js"></script>
-<script src="js/contact.js"></script>
-<script src="js/main.js"></script>
-<script src="js/know-about-me.js"></script>
+<!-- Case-study dialog -->
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner">
+    <button class="sheet-close icon-btn" id="sheet-close" aria-label="Close case study">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div id="sheet-body"></div>
+  </div>
+</dialog>
 
+<script src="data/portfolio-data.js"></script>
+<script src="js/v2.js" defer></script>
 </body>
 </html>
