@@ -88,10 +88,10 @@
   <div class="wrap room-inner">
     <p class="room-kicker mono"><a href="/" data-walk-home>Studio</a><span>/</span>Room 03 · The laptop</p>
     <h1 class="room-title">Research <span class="serif">at the edge.</span></h1>
-    <p class="room-lede">AI-assisted sub-THz imaging for non-contact biomedical skin analysis that works across every skin tone.</p>
+    <p class="room-lede">AI-assisted computational terahertz imaging that maps skin hydration across the whole sole, without contact.</p>
   </div>
   <aside class="room-spec" aria-label="At a glance">
-    <dl><div><dt>Band</dt><dd>100 GHz CW</dd></div><div><dt>Sensor</dt><dd>32 × 32 FPA</dd></div><div><dt>Status</dt><dd>DAC‑1 cleared</dd></div></dl>
+    <dl><div><dt>Volunteers</dt><dd>55</dd></div><div><dt>SSIM gain</dt><dd>20 / 20</dd></div><div><dt>Status</dt><dd>Compre cleared</dd></div></dl>
     <a class="room-walk" href="/skills" data-walk data-fx="63" data-fy="82">Walk to the bookstack <span aria-hidden="true">→</span></a>
   </aside>
   <span class="room-num" aria-hidden="true">03</span>
@@ -108,15 +108,15 @@
     <header class="sec-head" data-reveal>
       <span class="sec-num mono">(01)</span>
       <h2 class="sec-title">The pipeline</h2>
-      <p class="sec-sub">Six stages, from raw sub-THz frames to a validated hydration map.</p>
+      <p class="sec-sub">Six stages, from a terahertz video of the sole to a relative hydration map.</p>
     </header>
     <ol class="chain">
-      <li data-reveal style="--d:0.00s"><span class="chain-n">01</span><span class="mono dim">Acquire</span><h4>Capture in sub-THz</h4><p>A 100 GHz continuous-wave focal-plane-array camera (32 × 32 px) images the plantar skin in tiles: no contact, and blind to melanin.</p></li>
-      <li data-reveal style="--d:0.07s"><span class="chain-n">02</span><span class="mono dim">Stitch</span><h4>Register & blend</h4><p>Tiles are aligned with phase-correlation registration and fused with Gaussian–Laplacian pyramid blending.</p></li>
-      <li data-reveal style="--d:0.14s"><span class="chain-n">03</span><span class="mono dim">Enhance</span><h4>AI super-resolution</h4><p>A learned super-resolution stage recovers detail the coarse sensor grid cannot resolve on its own.</p></li>
-      <li data-reveal style="--d:0.21s"><span class="chain-n">04</span><span class="mono dim">Invert</span><h4>Dielectric inversion</h4><p>A per-pixel dielectric model turns reflected intensity into a quantitative hydration map.</p></li>
-      <li data-reveal style="--d:0.28s"><span class="chain-n">05</span><span class="mono dim">Classify</span><h4>CNN / ViT analysis</h4><p>Convolutional and transformer models stratify the maps across age groups.</p></li>
-      <li data-reveal style="--d:0.35s"><span class="chain-n">06</span><span class="mono dim">Validate</span><h4>Clinical benchmark</h4><p>Results are checked against a corneometer reference on Indian volunteer cohorts.</p></li>
+      <li data-reveal style="--d:0.00s"><span class="chain-n">01</span><span class="mono dim">Acquire</span><h4>Video of the sole</h4><p>A compact real-time terahertz camera with a small field of view records the foot as a video of overlapping strips. No contact, non-ionising.</p></li>
+      <li data-reveal style="--d:0.07s"><span class="chain-n">02</span><span class="mono dim">Screen</span><h4>AI scan-quality check</h4><p>Every scan in the 55-volunteer repository is verified and screened automatically by an AI quality check before it is used.</p></li>
+      <li data-reveal style="--d:0.14s"><span class="chain-n">03</span><span class="mono dim">Reconstruct</span><h4>Forward-model fusion</h4><p>A forward-model reconstruction combines all overlapping video frames into one complete plantar image.</p></li>
+      <li data-reveal style="--d:0.21s"><span class="chain-n">04</span><span class="mono dim">Segment</span><h4>AI foot outline</h4><p>AI-based segmentation finds the foot region; manual and automatic outlines can be compared side by side.</p></li>
+      <li data-reveal style="--d:0.28s"><span class="chain-n">05</span><span class="mono dim">Map</span><h4>Relative hydration</h4><p>A 106-foot reference map and a physics-based model turn the image into a map of relative skin hydration.</p></li>
+      <li data-reveal style="--d:0.35s"><span class="chain-n">06</span><span class="mono dim">Benchmark</span><h4>Corneometer agreement</h4><p>A benchmark study tests agreement with the corneometer and differences across age groups and genders.</p></li>
     </ol>
   </div>
 </section>

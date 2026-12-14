@@ -321,7 +321,7 @@
         '<ul>' + (r.highlights || []).map(function (h, i) { return '<li><span>' + String(i + 1).padStart(2, '0') + '</span>' + esc(h) + '</li>'; }).join('') + '</ul>' +
         '<div class="case-actions">' +
           (thz ? '<button class="btn btn-accent" data-open="thz_imaging">Research overview <span aria-hidden="true">→</span></button>' : '') +
-          (pres ? '<a class="btn btn-ghost" href="' + esc(pres) + '" target="_blank" rel="noopener">DAC-1 presentation <span aria-hidden="true">↗</span></a>' : '') +
+          (pres ? '<a class="btn btn-ghost" href="' + esc(pres) + '" target="_blank" rel="noopener">Research presentation <span aria-hidden="true">↗</span></a>' : '') +
         '</div>' +
         '<p class="mono dim" style="margin-top:22px">Supervisor · ' + esc(r.supervisor) + '</p>' +
       '</div>' +

@@ -20,7 +20,7 @@ ROOMS = [
     dict(key="work", n="02", obj="The camera shelf", name="Work", x=14.5, y=47, href="/work",
          blurb="Case studies: THz imaging, a self-built Li-Fi system, IP-camera firmware."),
     dict(key="research", n="03", obj="The laptop", name="Research", x=40.5, y=82, href="/research",
-         blurb="AI-assisted sub-THz imaging, from raw frames to a hydration map."),
+         blurb="AI-assisted terahertz imaging, from a video of the sole to a hydration map."),
     dict(key="skills", n="04", obj="The bookstack", name="Skills", x=63, y=82, href="/skills",
          blurb="The toolkit, from register maps to model weights, plus certificates."),
     dict(key="contact", n="05", obj="The lamp", name="Contact", x=81, y=33, href="/contact",
@@ -262,7 +262,7 @@ def home():
       <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>
       <div class="stat"><b>M.Tech</b><span>Advanced Instrumentation · completed</span></div>
       <div class="stat"><b data-count="4">4</b><span>ONVIF profiles implemented</span></div>
-      <div class="stat"><b>Ph.D.</b><span>In progress · DAC‑1 cleared</span></div>
+      <div class="stat"><b>Ph.D.</b><span>In progress · Compre cleared</span></div>
     </div>
   </div>
 </section>
@@ -318,7 +318,7 @@ def journey():
       <div class="about-body">
         <div class="prose" data-reveal>
           <p>At <strong>eInfochips (an Arrow Electronics company)</strong> I implemented ONVIF Profiles S, G, T and M and SUNAPI-compliant stacks for PTZ and multi-sensor cameras in C++ on Linux, wrote STM32 peripheral drivers inside Yocto-built BSPs, and integrated REST APIs with video-management systems.</p>
-          <p>I’ve completed my <strong>M.Tech in Advanced Instrumentation</strong> and am now pursuing a <strong>Ph.D. (IDDP) at AcSIR, CSIR-CSIO</strong> under Dr. Naveen Sharma, designing a compact sub-THz imaging pipeline with deep-learning enhancement for biomedical skin analysis.</p>
+          <p>I’ve completed my <strong>M.Tech in Advanced Instrumentation</strong> and am now pursuing a <strong>Ph.D. (IDDP) at AcSIR, CSIR-CSIO</strong> under Dr. Naveen Sharma, designing AI-assisted computational terahertz imaging with deep-learning enhancement for biomedical skin analysis.</p>
         </div>
         <ol class="path" id="timeline" data-reveal aria-label="Career timeline"></ol>
       </div>
@@ -360,12 +360,12 @@ def work():
 
 
 PIPE = [
-    ("Acquire", "Capture in sub-THz", "A 100 GHz continuous-wave focal-plane-array camera (32 × 32 px) images the plantar skin in tiles: no contact, and blind to melanin."),
-    ("Stitch", "Register & blend", "Tiles are aligned with phase-correlation registration and fused with Gaussian–Laplacian pyramid blending."),
-    ("Enhance", "AI super-resolution", "A learned super-resolution stage recovers detail the coarse sensor grid cannot resolve on its own."),
-    ("Invert", "Dielectric inversion", "A per-pixel dielectric model turns reflected intensity into a quantitative hydration map."),
-    ("Classify", "CNN / ViT analysis", "Convolutional and transformer models stratify the maps across age groups."),
-    ("Validate", "Clinical benchmark", "Results are checked against a corneometer reference on Indian volunteer cohorts."),
+    ('Acquire', 'Video of the sole', 'A compact real-time terahertz camera with a small field of view records the foot as a video of overlapping strips. No contact, non-ionising.'),
+    ('Screen', 'AI scan-quality check', 'Every scan in the 55-volunteer repository is verified and screened automatically by an AI quality check before it is used.'),
+    ('Reconstruct', 'Forward-model fusion', 'A forward-model reconstruction combines all overlapping video frames into one complete plantar image.'),
+    ('Segment', 'AI foot outline', 'AI-based segmentation finds the foot region; manual and automatic outlines can be compared side by side.'),
+    ('Map', 'Relative hydration', 'A 106-foot reference map and a physics-based model turn the image into a map of relative skin hydration.'),
+    ('Benchmark', 'Corneometer agreement', 'A benchmark study tests agreement with the corneometer and differences across age groups and genders.'),
 ]
 
 
@@ -375,8 +375,8 @@ def research():
         for i, (k, t, d) in enumerate(PIPE))
     body = "\n<main id=\"main\">" + room_hero(
         "research", 'Research <span class="serif">at the edge.</span>',
-        "AI-assisted sub-THz imaging for non-contact biomedical skin analysis that works across every skin tone.",
-        [("Band", "100 GHz CW"), ("Sensor", "32 × 32 FPA"), ("Status", "DAC‑1 cleared")]) + f"""
+        "AI-assisted computational terahertz imaging that maps skin hydration across the whole sole, without contact.",
+        [("Volunteers", "55"), ("SSIM gain", "20 / 20"), ("Status", "Compre cleared")]) + f"""
 <section class="section" id="research">
   <div class="wrap">
     <div class="research" id="research-block"></div>
@@ -385,7 +385,7 @@ def research():
 
 <section class="section section-ink" id="pipeline">
   <div class="wrap">
-{sec_head('01', 'The pipeline', 'Six stages, from raw sub-THz frames to a validated hydration map.')}
+{sec_head('01', 'The pipeline', 'Six stages, from a terahertz video of the sole to a relative hydration map.')}
     <ol class="chain">
 {steps}
     </ol>
