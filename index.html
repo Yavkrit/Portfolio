@@ -83,26 +83,14 @@
 
 <main id="main">
 <section class="studio" id="top">
-  <div class="scene-frame">
-    <div class="scene" id="scene">
-      <img class="scene-img" src="/images/v2/studio-1920.webp" srcset="/images/v2/studio-1280.webp 1280w, /images/v2/studio-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
-      <a class="pin" href="/journey" data-walk data-fx="54.5" data-fy="31" style="left:54.5%;top:31%" aria-label="Room 01: Journey, the desk"><span class="pin-dot">01</span><span class="pin-card"><b>Journey</b><i>The desk</i></span></a>
-      <a class="pin" href="/work" data-walk data-fx="14.5" data-fy="47" style="left:14.5%;top:47%" aria-label="Room 02: Work, the camera shelf"><span class="pin-dot">02</span><span class="pin-card"><b>Work</b><i>The camera shelf</i></span></a>
-      <a class="pin" href="/research" data-walk data-fx="40.5" data-fy="82" style="left:40.5%;top:82%" aria-label="Room 03: Research, the laptop"><span class="pin-dot">03</span><span class="pin-card"><b>Research</b><i>The laptop</i></span></a>
-      <a class="pin" href="/skills" data-walk data-fx="63" data-fy="82" style="left:63%;top:82%" aria-label="Room 04: Skills, the bookstack"><span class="pin-dot">04</span><span class="pin-card"><b>Skills</b><i>The bookstack</i></span></a>
-      <a class="pin" href="/contact" data-walk data-fx="81" data-fy="33" style="left:81%;top:33%" aria-label="Room 05: Contact, the lamp"><span class="pin-dot">05</span><span class="pin-card"><b>Contact</b><i>The lamp</i></span></a>
-    </div>
-  </div>
-  <div class="studio-veil" aria-hidden="true"></div>
-
-  <div class="wrap studio-copy">
+  <div class="wrap studio-grid">
+  <div class="studio-copy">
     <p class="studio-kicker"><span class="status"><span class="pulse"></span>Open to research collaborations</span></p>
     <h1 class="studio-title" aria-label="Yavkrit Vashishtha">
       <span class="line"><span>Yavkrit</span></span>
       <span class="line"><span>Vashishtha<em class="accent-dot">.</em></span></span>
     </h1>
     <p class="studio-lede">Embedded engineer turned doctoral researcher. Step into the studio, then tap a pin to walk into a room.</p>
-  </div>
 
   <aside class="studio-spec" aria-label="At a glance">
     <dl>
@@ -110,9 +98,21 @@
       <div><dt>M.Tech</dt><dd>Completed ✓</dd></div>
       <div><dt>Base</dt><dd>CSIR-CSIO, Chandigarh</dd></div>
     </dl>
-    <a class="room-walk" href="/journey" data-walk data-fx="54.5" data-fy="31">Start the tour <span aria-hidden="true">→</span></a>
+    <a class="room-walk" href="/journey" data-walk data-fx="34" data-fy="46">Start the tour <span aria-hidden="true">→</span></a>
   </aside>
-  <p class="studio-hint mono" aria-hidden="true"><i></i>Tap a pin to walk in</p>
+  </div>
+  <div class="scene-window">
+    <div class="scene" id="scene">
+      <img class="scene-img" src="/images/v2/studio-1920.webp" srcset="/images/v2/studio-1280.webp 1280w, /images/v2/studio-1920.webp 1920w" sizes="(max-width: 1000px) 100vw, 62vw" width="1920" height="1080" alt="Illustration of Yavkrit at his desk: lamp, frame, laptop, bookshelf and mug" fetchpriority="high">
+      <a class="pin" href="/journey" data-walk data-fx="34" data-fy="46" style="left:34%;top:46%" aria-label="Room 01: Journey, the frame"><span class="pin-dot">01</span><span class="pin-card"><b>Journey</b><i>The frame</i></span></a>
+      <a class="pin" href="/work" data-walk data-fx="29" data-fy="76" style="left:29%;top:76%" aria-label="Room 02: Work, the laptop"><span class="pin-dot">02</span><span class="pin-card"><b>Work</b><i>The laptop</i></span></a>
+      <a class="pin pin--left" href="/research" data-walk data-fx="86" data-fy="26" style="left:86%;top:26%" aria-label="Room 03: Research, the bookshelf"><span class="pin-dot">03</span><span class="pin-card"><b>Research</b><i>The bookshelf</i></span></a>
+      <a class="pin pin--left" href="/skills" data-walk data-fx="83" data-fy="86" style="left:83%;top:86%" aria-label="Room 04: Skills, the mug"><span class="pin-dot">04</span><span class="pin-card"><b>Skills</b><i>The mug</i></span></a>
+      <a class="pin" href="/contact" data-walk data-fx="20" data-fy="30" style="left:20%;top:30%" aria-label="Room 05: Contact, the lamp"><span class="pin-dot">05</span><span class="pin-card"><b>Contact</b><i>The lamp</i></span></a>
+    </div>
+    <p class="studio-hint mono" aria-hidden="true"><i></i>Tap a pin to walk in</p>
+  </div>
+  </div>
 </section>
 
 <div class="marquee" aria-label="Organisations I have worked with">
@@ -127,7 +127,7 @@
     <p class="statement" data-reveal>
       I spent two years writing production firmware for IP cameras used by
       <span class="hl">tier&#8209;1 security brands</span>. Now, with my M.Tech in Advanced Instrumentation
-      complete, I’m applying that discipline to <span class="serif">sub-terahertz imaging</span> in my Ph.D.
+      complete, I’m applying that discipline to <span class="serif">terahertz imaging</span> in my Ph.D.
     </p>
     <div class="stats" data-reveal>
       <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>
@@ -164,11 +164,11 @@
       <p class="sec-sub">Five rooms in one studio. Pick where to walk.</p>
     </header>
     <nav class="room-cards" aria-label="Rooms">
-      <a class="room-card" href="/journey" data-walk data-fx="54.5" data-fy="31" data-reveal style="--d:0.00s"><span class="room-card-img" style="--fx:54.5%;--fy:31%" aria-hidden="true"></span><span class="room-card-n mono">Room 01 · The desk</span><b>Journey</b><span class="room-card-d">Who I am and how I got here: SMT lines, camera firmware, the lab.</span></a>
-      <a class="room-card" href="/work" data-walk data-fx="14.5" data-fy="47" data-reveal style="--d:0.07s"><span class="room-card-img" style="--fx:14.5%;--fy:47%" aria-hidden="true"></span><span class="room-card-n mono">Room 02 · The camera shelf</span><b>Work</b><span class="room-card-d">Case studies: THz imaging, a self-built Li-Fi system, IP-camera firmware.</span></a>
-      <a class="room-card" href="/research" data-walk data-fx="40.5" data-fy="82" data-reveal style="--d:0.14s"><span class="room-card-img" style="--fx:40.5%;--fy:82%" aria-hidden="true"></span><span class="room-card-n mono">Room 03 · The laptop</span><b>Research</b><span class="room-card-d">AI-assisted terahertz imaging, from a video of the sole to a hydration map.</span></a>
-      <a class="room-card" href="/skills" data-walk data-fx="63" data-fy="82" data-reveal style="--d:0.21s"><span class="room-card-img" style="--fx:63%;--fy:82%" aria-hidden="true"></span><span class="room-card-n mono">Room 04 · The bookstack</span><b>Skills</b><span class="room-card-d">The toolkit, from register maps to model weights, plus certificates.</span></a>
-      <a class="room-card" href="/contact" data-walk data-fx="81" data-fy="33" data-reveal style="--d:0.28s"><span class="room-card-img" style="--fx:81%;--fy:33%" aria-hidden="true"></span><span class="room-card-n mono">Room 05 · The lamp</span><b>Contact</b><span class="room-card-d">Collaborations, roles or a question about THz imaging.</span></a>
+      <a class="room-card" href="/journey" data-walk data-fx="34" data-fy="46" data-reveal style="--d:0.00s"><span class="room-card-img" style="--fx:34%;--fy:46%" aria-hidden="true"></span><span class="room-card-n mono">Room 01 · The frame</span><b>Journey</b><span class="room-card-d">Who I am and how I got here: SMT lines, camera firmware, the lab.</span></a>
+      <a class="room-card" href="/work" data-walk data-fx="29" data-fy="76" data-reveal style="--d:0.07s"><span class="room-card-img" style="--fx:29%;--fy:76%" aria-hidden="true"></span><span class="room-card-n mono">Room 02 · The laptop</span><b>Work</b><span class="room-card-d">Case studies: THz imaging, a self-built Li-Fi system, IP-camera firmware.</span></a>
+      <a class="room-card" href="/research" data-walk data-fx="86" data-fy="26" data-reveal style="--d:0.14s"><span class="room-card-img" style="--fx:86%;--fy:26%" aria-hidden="true"></span><span class="room-card-n mono">Room 03 · The bookshelf</span><b>Research</b><span class="room-card-d">AI-assisted terahertz imaging, from a video of the sole to a hydration map.</span></a>
+      <a class="room-card" href="/skills" data-walk data-fx="83" data-fy="86" data-reveal style="--d:0.21s"><span class="room-card-img" style="--fx:83%;--fy:86%" aria-hidden="true"></span><span class="room-card-n mono">Room 04 · The mug</span><b>Skills</b><span class="room-card-d">The toolkit, from register maps to model weights, plus certificates.</span></a>
+      <a class="room-card" href="/contact" data-walk data-fx="20" data-fy="30" data-reveal style="--d:0.28s"><span class="room-card-img" style="--fx:20%;--fy:30%" aria-hidden="true"></span><span class="room-card-n mono">Room 05 · The lamp</span><b>Contact</b><span class="room-card-d">Collaborations, roles or a question about THz imaging.</span></a>
     </nav>
   </div>
 </section>

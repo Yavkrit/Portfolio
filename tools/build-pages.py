@@ -15,15 +15,15 @@ EMAIL = "yvashishtha04@gmail.com"
 
 # Rooms on the studio scene (positions are % of the 16:9 frame).
 ROOMS = [
-    dict(key="journey", n="01", obj="The desk", name="Journey", x=54.5, y=31, href="/journey",
+    dict(key="journey", n="01", obj="The frame", name="Journey", x=34, y=46, href="/journey",
          blurb="Who I am and how I got here: SMT lines, camera firmware, the lab."),
-    dict(key="work", n="02", obj="The camera shelf", name="Work", x=14.5, y=47, href="/work",
+    dict(key="work", n="02", obj="The laptop", name="Work", x=29, y=76, href="/work",
          blurb="Case studies: THz imaging, a self-built Li-Fi system, IP-camera firmware."),
-    dict(key="research", n="03", obj="The laptop", name="Research", x=40.5, y=82, href="/research",
+    dict(key="research", n="03", obj="The bookshelf", name="Research", x=86, y=26, href="/research",
          blurb="AI-assisted terahertz imaging, from a video of the sole to a hydration map."),
-    dict(key="skills", n="04", obj="The bookstack", name="Skills", x=63, y=82, href="/skills",
+    dict(key="skills", n="04", obj="The mug", name="Skills", x=83, y=86, href="/skills",
          blurb="The toolkit, from register maps to model weights, plus certificates."),
-    dict(key="contact", n="05", obj="The lamp", name="Contact", x=81, y=33, href="/contact",
+    dict(key="contact", n="05", obj="The lamp", name="Contact", x=20, y=30, href="/contact",
          blurb="Collaborations, roles or a question about THz imaging."),
 ]
 BY = {r["key"]: r for r in ROOMS}
@@ -118,7 +118,7 @@ def scene_img(cls="scene-img", eager=True):
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (f'<img class="{cls}" src="/images/v2/studio-1920.webp" '
             f'srcset="/images/v2/studio-1280.webp 1280w, /images/v2/studio-1920.webp 1920w" '
-            f'sizes="100vw" width="1920" height="1080" alt="" {load}>')
+            f'sizes="(max-width: 1000px) 100vw, 62vw" width="1920" height="1080" alt="Illustration of Yavkrit at his desk: lamp, frame, laptop, bookshelf and mug" {load}>')
 
 
 def room_hero(key, title_html, lede, spec, kicker=None):
@@ -128,9 +128,9 @@ def room_hero(key, title_html, lede, spec, kicker=None):
     rows = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in spec)
     return f"""
 <section class="room" id="top" style="--fx:{r['x']}%;--fy:{r['y']}%">
-  <div class="scene-frame" aria-hidden="true"><div class="scene">{scene_img()}</div></div>
-  <div class="room-veil" aria-hidden="true"></div>
-  <div class="wrap room-inner">
+  <div class="wrap room-grid">
+  <div class="room-col">
+  <div class="room-inner">
     <p class="room-kicker mono"><a href="/" data-walk-home>Studio</a><span>/</span>Room {r['n']} · {kicker or r['obj']}</p>
     <h1 class="room-title">{title_html}</h1>
     <p class="room-lede">{lede}</p>
@@ -139,7 +139,13 @@ def room_hero(key, title_html, lede, spec, kicker=None):
     <dl>{rows}</dl>
     <a class="room-walk" href="{nxt['href']}" data-walk data-fx="{nxt['x']}" data-fy="{nxt['y']}">Walk to {nxt['obj'].lower()} <span aria-hidden="true">→</span></a>
   </aside>
-  <span class="room-num" aria-hidden="true">{r['n']}</span>
+  </div>
+  <div class="scene-window" aria-hidden="true">
+    <div class="scene">{scene_img()}
+      <span class="here{' here--up' if r['y'] > 60 else ''}" style="left:{r['x']}%;top:{r['y']}%"><span class="pin-dot">{r['n']}</span><span class="here-label mono">You are here · {r['obj']}</span></span>
+    </div>
+  </div>
+  </div>
 </section>
 """
 
@@ -205,7 +211,7 @@ def sec_head(num, title, sub=""):
 
 def home():
     pins = "\n".join(
-        f'      <a class="pin" href="{r["href"]}" data-walk data-fx="{r["x"]}" data-fy="{r["y"]}" style="left:{r["x"]}%;top:{r["y"]}%" aria-label="Room {r["n"]}: {r["name"]}, {r["obj"].lower()}">'
+        f'      <a class="pin{" pin--left" if r["x"] > 60 else ""}" href="{r["href"]}" data-walk data-fx="{r["x"]}" data-fy="{r["y"]}" style="left:{r["x"]}%;top:{r["y"]}%" aria-label="Room {r["n"]}: {r["name"]}, {r["obj"].lower()}">'
         f'<span class="pin-dot">{r["n"]}</span><span class="pin-card"><b>{r["name"]}</b><i>{r["obj"]}</i></span></a>'
         for r in ROOMS)
     cards = "\n".join(
@@ -216,22 +222,14 @@ def home():
     body = f"""
 <main id="main">
 <section class="studio" id="top">
-  <div class="scene-frame">
-    <div class="scene" id="scene">
-      {scene_img()}
-{pins}
-    </div>
-  </div>
-  <div class="studio-veil" aria-hidden="true"></div>
-
-  <div class="wrap studio-copy">
+  <div class="wrap studio-grid">
+  <div class="studio-copy">
     <p class="studio-kicker"><span class="status"><span class="pulse"></span>Open to research collaborations</span></p>
     <h1 class="studio-title" aria-label="Yavkrit Vashishtha">
       <span class="line"><span>Yavkrit</span></span>
       <span class="line"><span>Vashishtha<em class="accent-dot">.</em></span></span>
     </h1>
     <p class="studio-lede">Embedded engineer turned doctoral researcher. Step into the studio, then tap a pin to walk into a room.</p>
-  </div>
 
   <aside class="studio-spec" aria-label="At a glance">
     <dl>
@@ -241,7 +239,15 @@ def home():
     </dl>
     <a class="room-walk" href="/journey" data-walk data-fx="{BY['journey']['x']}" data-fy="{BY['journey']['y']}">Start the tour <span aria-hidden="true">→</span></a>
   </aside>
-  <p class="studio-hint mono" aria-hidden="true"><i></i>Tap a pin to walk in</p>
+  </div>
+  <div class="scene-window">
+    <div class="scene" id="scene">
+      {scene_img()}
+{pins}
+    </div>
+    <p class="studio-hint mono" aria-hidden="true"><i></i>Tap a pin to walk in</p>
+  </div>
+  </div>
 </section>
 
 <div class="marquee" aria-label="Organisations I have worked with">
@@ -256,7 +262,7 @@ def home():
     <p class="statement" data-reveal>
       I spent two years writing production firmware for IP cameras used by
       <span class="hl">tier&#8209;1 security brands</span>. Now, with my M.Tech in Advanced Instrumentation
-      complete, I’m applying that discipline to <span class="serif">sub-terahertz imaging</span> in my Ph.D.
+      complete, I’m applying that discipline to <span class="serif">terahertz imaging</span> in my Ph.D.
     </p>
     <div class="stats" data-reveal>
       <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>

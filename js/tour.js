@@ -36,12 +36,12 @@
   window.addEventListener('pageshow', function (e) { if (e.persisted) doc.classList.remove('is-walking'); });
 
   // gentle parallax on the studio scene (fine pointers only)
-  var studio = document.querySelector('.studio .scene-frame');
+  var studio = document.querySelector('.studio .scene-window');
   if (studio && !reduce && window.matchMedia('(pointer: fine)').matches) {
     var raf = 0, mx = 0, my = 0;
     window.addEventListener('pointermove', function (e) {
-      mx = (e.clientX / window.innerWidth - 0.5) * -14; my = (e.clientY / window.innerHeight - 0.5) * -10;
-      if (!raf) raf = requestAnimationFrame(function () { studio.style.transform = 'translate(' + mx.toFixed(1) + 'px,' + my.toFixed(1) + 'px)'; raf = 0; });
+      mx = (e.clientX / window.innerWidth - 0.5) * 5; my = (e.clientY / window.innerHeight - 0.5) * -4;
+      if (!raf) raf = requestAnimationFrame(function () { studio.style.transform = 'perspective(1400px) rotateY(' + mx.toFixed(2) + 'deg) rotateX(' + my.toFixed(2) + 'deg)'; raf = 0; });
     }, { passive: true });
     studio.style.transition = 'transform .6s cubic-bezier(.22,1,.36,1)';
   }
