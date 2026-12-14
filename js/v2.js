@@ -59,19 +59,6 @@
   }, { passive: true });
   onScroll();
 
-  var navLinks = $$('.nav-links a');
-  if ('IntersectionObserver' in window) {
-    var secIO = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        navLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === '#' + e.target.id); });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    ['about', 'experience', 'work', 'research', 'skills', 'contact'].forEach(function (id) {
-      var el = document.getElementById(id); if (el) secIO.observe(el);
-    });
-  }
-
   /* ---------------- mobile menu ---------------- */
   var menuBtn = $('#menu-btn');
   var menu = $('#menu');
@@ -228,6 +215,18 @@
     if (!el || !D.timeline) return;
     el.innerHTML = D.timeline.slice().reverse().map(function (t) {
       return '<li><span class="y">' + esc(t.year) + '</span><div><h4>' + esc(t.event) + '</h4><p>' + esc(t.detail) + '</p></div></li>';
+    }).join('');
+  })();
+
+  /* ---------------- education ---------------- */
+  (function () {
+    var el = $('#edu-list');
+    if (!el || !D.education) return;
+    el.innerHTML = D.education.map(function (e, i) {
+      var st = e.status ? '<span class="tag ' + (e.status === 'Completed' ? 'tag-ok">✓ ' : 'tag-accent">● ') + esc(e.status) + '</span>' : '';
+      return '<div class="edu-card" data-reveal style="--d:' + (i * 0.08) + 's">' +
+        '<div class="edu-top"><span class="mono">' + esc(e.period) + '</span>' + st + '</div>' +
+        '<h4>' + esc(e.degree) + '</h4><p>' + esc(e.institution) + '</p><p>' + esc(e.location) + ' · ' + esc(e.details) + '</p></div>';
     }).join('');
   })();
 

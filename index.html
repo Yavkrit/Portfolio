@@ -3,28 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Yavkrit Vashishtha — Embedded Software Engineer & Research Scholar</title>
-<meta name="description" content="Yavkrit Vashishtha — Embedded Software Engineer, M.Tech (Advanced Instrumentation) and Ph.D. scholar at CSIR-CSIO. Firmware, ONVIF/SUNAPI, Linux/RTOS, and AI-driven sub-THz biomedical imaging.">
+<title>Yavkrit Vashishtha — Embedded Systems & THz Research</title>
+<meta name="description" content="Yavkrit Vashishtha: embedded software engineer, M.Tech (Advanced Instrumentation) and Ph.D. scholar at CSIR-CSIO. Firmware, ONVIF/SUNAPI, Linux/RTOS and AI-driven sub-THz imaging.">
 <meta name="author" content="Yavkrit Vashishtha">
 <meta name="theme-color" content="#08090b">
 <link rel="canonical" href="https://www.yavkrit.in/">
-
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.yavkrit.in/">
 <meta property="og:title" content="Yavkrit Vashishtha — Embedded Systems & THz Research">
-<meta property="og:description" content="Firmware engineer turned doctoral researcher. Embedded camera platforms, Linux/RTOS, and AI-assisted sub-THz imaging at CSIR-CSIO.">
+<meta property="og:description" content="Yavkrit Vashishtha: embedded software engineer, M.Tech (Advanced Instrumentation) and Ph.D. scholar at CSIR-CSIO. Firmware, ONVIF/SUNAPI, Linux/RTOS and AI-driven sub-THz imaging.">
 <meta property="og:image" content="https://www.yavkrit.in/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.yavkrit.in/og-image.jpg">
-
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="images/v2/portrait-hero-1000.webp" fetchpriority="high">
-
+<link rel="preload" as="image" href="/images/v2/studio-1920.webp" fetchpriority="high">
 <script>
   (function () {
     try {
@@ -35,38 +31,35 @@
     document.documentElement.classList.add('js');
   })();
 </script>
-<link rel="stylesheet" href="css/v2.css">
+<link rel="stylesheet" href="/css/v2.css">
+<link rel="stylesheet" href="/css/tour.css">
 </head>
-<body>
+<body data-page="home">
 
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
 
-<!-- ═════════ NAV ═════════ -->
 <header class="nav" id="nav">
-  <a href="#top" class="brand" aria-label="Yavkrit Vashishtha — home">
+  <a href="/" class="brand" aria-label="Yavkrit Vashishtha, home">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
       <rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-opacity=".25"/>
       <path d="M6 18 Q 9 18 10.5 13 T 15 13 T 19.5 18 T 26 14" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
     </svg>
     <span class="brand-name">Yavkrit<span class="brand-dim"> Vashishtha</span></span>
   </a>
-
-  <nav class="nav-links" aria-label="Primary">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#work">Work</a>
-    <a href="#research">Research</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
+  <nav class="nav-links tour-links" aria-label="Rooms">
+    <a href="/journey"><i>01</i>Journey</a>
+    <a href="/work"><i>02</i>Work</a>
+    <a href="/research"><i>03</i>Research</a>
+    <a href="/skills"><i>04</i>Skills</a>
+    <a href="/contact"><i>05</i>Contact</a>
   </nav>
-
   <div class="nav-actions">
     <button class="icon-btn" id="theme-toggle" aria-label="Switch colour theme">
       <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
       <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7z"/></svg>
     </button>
-    <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-sm">Résumé</a>
+    <a href="/assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-sm">Résumé</a>
     <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
       <span></span><span></span>
     </button>
@@ -75,131 +68,80 @@
 
 <div class="menu" id="menu" aria-hidden="true">
   <nav aria-label="Mobile">
-    <a href="#about"><i>01</i>About</a>
-    <a href="#experience"><i>02</i>Experience</a>
-    <a href="#work"><i>03</i>Work</a>
-    <a href="#research"><i>04</i>Research</a>
-    <a href="#skills"><i>05</i>Skills</a>
-    <a href="#contact"><i>06</i>Contact</a>
+    <a href="/"><i>00</i>Studio</a>
+    <a href="/journey" data-walk><i>01</i>Journey</a>
+    <a href="/work" data-walk><i>02</i>Work</a>
+    <a href="/research" data-walk><i>03</i>Research</a>
+    <a href="/skills" data-walk><i>04</i>Skills</a>
+    <a href="/contact" data-walk><i>05</i>Contact</a>
   </nav>
   <div class="menu-foot">
     <a href="mailto:yvashishtha04@gmail.com">yvashishtha04@gmail.com</a>
-    <a href="assets/resume.pdf" target="_blank" rel="noopener">Download résumé ↗</a>
+    <a href="/assets/resume.pdf" target="_blank" rel="noopener">Download résumé ↗</a>
   </div>
 </div>
 
 <main id="main">
-
-<!-- ═════════ HERO ═════════ -->
-<section class="hero" id="top">
-  <canvas class="hero-wave" id="hero-wave" aria-hidden="true"></canvas>
-
-  <div class="hero-inner">
-   <div class="hero-main">
-    <div class="hero-meta">
-      <span class="status"><span class="pulse"></span>Open to research collaborations</span>
-      <span class="mono dim">CSIR-CSIO · Chandigarh, IN</span>
+<section class="studio" id="top">
+  <div class="scene-frame">
+    <div class="scene" id="scene">
+      <img class="scene-img" src="/images/v2/studio-1920.webp" srcset="/images/v2/studio-1280.webp 1280w, /images/v2/studio-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
+      <a class="pin" href="/journey" data-walk data-fx="54.5" data-fy="31" style="left:54.5%;top:31%" aria-label="Room 01: Journey, the desk"><span class="pin-dot">01</span><span class="pin-card"><b>Journey</b><i>The desk</i></span></a>
+      <a class="pin" href="/work" data-walk data-fx="14.5" data-fy="47" style="left:14.5%;top:47%" aria-label="Room 02: Work, the camera shelf"><span class="pin-dot">02</span><span class="pin-card"><b>Work</b><i>The camera shelf</i></span></a>
+      <a class="pin" href="/research" data-walk data-fx="40.5" data-fy="82" style="left:40.5%;top:82%" aria-label="Room 03: Research, the laptop"><span class="pin-dot">03</span><span class="pin-card"><b>Research</b><i>The laptop</i></span></a>
+      <a class="pin" href="/skills" data-walk data-fx="63" data-fy="82" style="left:63%;top:82%" aria-label="Room 04: Skills, the bookstack"><span class="pin-dot">04</span><span class="pin-card"><b>Skills</b><i>The bookstack</i></span></a>
+      <a class="pin" href="/contact" data-walk data-fx="81" data-fy="33" style="left:81%;top:33%" aria-label="Room 05: Contact, the lamp"><span class="pin-dot">05</span><span class="pin-card"><b>Contact</b><i>The lamp</i></span></a>
     </div>
+  </div>
+  <div class="studio-veil" aria-hidden="true"></div>
 
-    <h1 class="hero-title" aria-label="Yavkrit Vashishtha">
+  <div class="wrap studio-copy">
+    <p class="studio-kicker"><span class="status"><span class="pulse"></span>Open to research collaborations</span></p>
+    <h1 class="studio-title" aria-label="Yavkrit Vashishtha">
       <span class="line"><span>Yavkrit</span></span>
       <span class="line"><span>Vashishtha<em class="accent-dot">.</em></span></span>
     </h1>
-
-      <div class="hero-copy">
-        <p class="hero-lede">
-          Embedded engineer turned doctoral researcher. I build
-          <span class="serif">firmware that ships</span> and
-          <span class="serif">imaging systems that see</span> what light can’t.
-        </p>
-        <p class="hero-roles mono" aria-live="polite">
-          <span class="dim">Currently engineering&nbsp;</span><span class="role" id="role">firmware systems</span><span class="caret"></span>
-        </p>
-        <div class="hero-cta">
-          <a href="#work" class="btn btn-accent">View selected work <span aria-hidden="true">→</span></a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
-        </div>
-      </div>
-   </div>
-
-      <figure class="scan" id="scan" aria-label="Portrait of Yavkrit Vashishtha">
-        <img class="scan-base" src="images/v2/portrait-hero-1000.webp"
-             srcset="images/v2/portrait-hero-600.webp 600w, images/v2/portrait-hero-1000.webp 1000w"
-             sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1502"
-             alt="Yavkrit Vashishtha" fetchpriority="high">
-        <img class="scan-alt" src="images/v2/portrait-tech-1000.webp"
-             srcset="images/v2/portrait-tech-600.webp 600w, images/v2/portrait-tech-1000.webp 1000w"
-             sizes="(max-width: 900px) 80vw, 30vw" width="1000" height="1502"
-             alt="" aria-hidden="true" loading="lazy" decoding="async">
-        <span class="scan-line" aria-hidden="true"></span>
-        <span class="scan-corners" aria-hidden="true"></span>
-        <figcaption class="scan-readout mono" aria-hidden="true">
-          <span>SUB-THz SCAN</span><span id="scan-val">0.000</span>
-        </figcaption>
-      </figure>
+    <p class="studio-lede">Embedded engineer turned doctoral researcher. Step into the studio, then tap a pin to walk into a room.</p>
   </div>
 
-  <a href="#about" class="scroll-cue mono" aria-label="Scroll to About">
-    <span>Scroll</span><span class="scroll-cue-line"></span>
-  </a>
+  <aside class="studio-spec" aria-label="At a glance">
+    <dl>
+      <div><dt>Now</dt><dd>Ph.D. · in progress</dd></div>
+      <div><dt>M.Tech</dt><dd>Completed ✓</dd></div>
+      <div><dt>Base</dt><dd>CSIR-CSIO, Chandigarh</dd></div>
+    </dl>
+    <a class="room-walk" href="/journey" data-walk data-fx="54.5" data-fy="31">Start the tour <span aria-hidden="true">→</span></a>
+  </aside>
+  <p class="studio-hint mono" aria-hidden="true"><i></i>Tap a pin to walk in</p>
 </section>
 
-<!-- ═════════ MARQUEE ═════════ -->
 <div class="marquee" aria-label="Organisations I have worked with">
   <div class="marquee-track">
-    <span>eInfochips</span><i>✦</i><span>Arrow Electronics</span><i>✦</i><span>CSIR-CSIO</span><i>✦</i><span>AcSIR New Delhi</span><i>✦</i><span>Hanwha Vision</span><i>✦</i><span>Honeywell</span><i>✦</i><span>vivo / DBG</span><i>✦</i><span>CHARUSAT</span><i>✦</i>
-    <span aria-hidden="true">eInfochips</span><i>✦</i><span aria-hidden="true">Arrow Electronics</span><i>✦</i><span aria-hidden="true">CSIR-CSIO</span><i>✦</i><span aria-hidden="true">AcSIR New Delhi</span><i>✦</i><span aria-hidden="true">Hanwha Vision</span><i>✦</i><span aria-hidden="true">Honeywell</span><i>✦</i><span aria-hidden="true">vivo / DBG</span><i>✦</i><span aria-hidden="true">CHARUSAT</span><i>✦</i>
+    <span>eInfochips</span><i>✦</i><span>Arrow Electronics</span><i>✦</i><span>CSIR-CSIO</span><i>✦</i><span>AcSIR</span><i>✦</i><span>Hanwha Vision</span><i>✦</i><span>Honeywell</span><i>✦</i><span>vivo / DBG</span><i>✦</i><span>CHARUSAT</span><i>✦</i>
+    <span aria-hidden="true">eInfochips</span><i>✦</i><span aria-hidden="true">Arrow Electronics</span><i>✦</i><span aria-hidden="true">CSIR-CSIO</span><i>✦</i><span aria-hidden="true">AcSIR</span><i>✦</i><span aria-hidden="true">Hanwha Vision</span><i>✦</i><span aria-hidden="true">Honeywell</span><i>✦</i><span aria-hidden="true">vivo / DBG</span><i>✦</i><span aria-hidden="true">CHARUSAT</span><i>✦</i>
   </div>
 </div>
 
-<!-- ═════════ ABOUT ═════════ -->
-<section class="section" id="about">
+<section class="section" id="statement">
   <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(01)</span>
-      <h2 class="sec-title">About</h2>
-    </header>
-
     <p class="statement" data-reveal>
-      I spent two years writing production firmware for professional IP cameras used by
-      <span class="hl">tier&#8209;1 security brands</span>. Now I’m applying that same
-      engineering discipline to <span class="serif">sub-terahertz imaging</span> — building
-      AI-assisted, non-contact diagnostics that work across every skin tone.
+      I spent two years writing production firmware for IP cameras used by
+      <span class="hl">tier&#8209;1 security brands</span>. Now, with my M.Tech in Advanced Instrumentation
+      complete, I’m applying that discipline to <span class="serif">sub-terahertz imaging</span> in my Ph.D.
     </p>
-
-    <div class="about-grid">
-      <figure class="about-photo" data-reveal>
-        <img src="images/v2/portrait-about-1000.webp"
-             srcset="images/v2/portrait-about-600.webp 600w, images/v2/portrait-about-1000.webp 1000w"
-             sizes="(max-width: 900px) 90vw, 34vw" width="1000" height="1502"
-             alt="Yavkrit Vashishtha, portrait" loading="lazy" decoding="async">
-        <figcaption class="mono"><span>Research Engineer</span><span>Chandigarh, IN</span></figcaption>
-      </figure>
-
-      <div class="about-body">
-        <div class="stats" data-reveal>
-          <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>
-          <div class="stat"><b>M.Tech</b><span>Advanced Instrumentation — completed</span></div>
-          <div class="stat"><b data-count="4">4</b><span>ONVIF profiles implemented</span></div>
-          <div class="stat"><b>Ph.D.</b><span>In progress · DAC‑1 cleared</span></div>
-        </div>
-
-        <div class="prose" data-reveal>
-          <p>At <strong>eInfochips (an Arrow Electronics company)</strong> I implemented ONVIF Profiles S, G, T and M and SUNAPI-compliant stacks for PTZ and multi-sensor cameras in C++ on Linux, wrote STM32 peripheral drivers inside Yocto-built BSPs, and integrated REST APIs with video-management systems.</p>
-          <p>I’ve completed my <strong>M.Tech in Advanced Instrumentation</strong> and am now pursuing a <strong>Ph.D. (IDDP) at AcSIR, CSIR-CSIO</strong> under Dr. Naveen Sharma — designing a compact sub-THz imaging pipeline with deep-learning enhancement for biomedical skin analysis.</p>
-        </div>
-
-        <ol class="path" id="timeline" data-reveal aria-label="Career timeline"></ol>
-      </div>
+    <div class="stats" data-reveal>
+      <div class="stat"><b data-count="2" data-suffix="+">2+</b><span>Years in industry</span></div>
+      <div class="stat"><b>M.Tech</b><span>Advanced Instrumentation · completed</span></div>
+      <div class="stat"><b data-count="4">4</b><span>ONVIF profiles implemented</span></div>
+      <div class="stat"><b>Ph.D.</b><span>In progress · DAC‑1 cleared</span></div>
     </div>
   </div>
 </section>
 
-<!-- ═════════ INTRO VIDEO ═════════ -->
 <section class="section section-tight" id="intro">
   <div class="wrap">
     <div class="film" data-reveal>
-      <video id="film-video" playsinline preload="metadata" src="assets/Video.mp4" poster="images/v2/film-poster.webp" aria-label="Video introduction by Yavkrit"></video>
+      <video id="film-video" playsinline preload="metadata" src="/assets/Video.mp4" poster="/images/v2/film-poster.webp" aria-label="Video introduction by Yavkrit"></video>
       <div class="film-veil"></div>
       <button class="film-play" id="film-play" aria-label="Play introduction video">
         <span class="film-play-ring"></span>
@@ -214,112 +156,20 @@
   </div>
 </section>
 
-<!-- ═════════ EXPERIENCE ═════════ -->
-<section class="section" id="experience">
+<section class="section" id="rooms">
   <div class="wrap">
     <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(02)</span>
-      <h2 class="sec-title">Experience</h2>
-      <p class="sec-sub">From the production line, to production firmware, to the research lab.</p>
+      <span class="sec-num mono">(01)</span>
+      <h2 class="sec-title">The rooms</h2>
+      <p class="sec-sub">Five rooms in one studio. Pick where to walk.</p>
     </header>
-    <div class="xp" id="xp-list"></div>
-  </div>
-</section>
-
-<!-- ═════════ WORK ═════════ -->
-<section class="section" id="work">
-  <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(03)</span>
-      <h2 class="sec-title">Selected work</h2>
-      <p class="sec-sub">Each project is a full case study — problem, approach, architecture, outcome.</p>
-    </header>
-    <div class="work" id="work-list"></div>
-
-    <h3 class="sub-head mono" data-reveal>Data science capstones</h3>
-    <div class="caps" id="caps-list"></div>
-  </div>
-</section>
-
-<!-- ═════════ RESEARCH ═════════ -->
-<section class="section section-ink" id="research">
-  <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(04)</span>
-      <h2 class="sec-title">Research</h2>
-    </header>
-    <div class="research" id="research-block"></div>
-  </div>
-</section>
-
-<!-- ═════════ SKILLS ═════════ -->
-<section class="section" id="skills">
-  <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(05)</span>
-      <h2 class="sec-title">Toolkit</h2>
-      <p class="sec-sub">Comfortable from the register map up to the model weights.</p>
-    </header>
-    <div class="skills" id="skills-grid"></div>
-
-    <h3 class="sub-head mono" data-reveal>Certifications</h3>
-    <ul class="certs" id="certs-list"></ul>
-  </div>
-</section>
-
-<!-- ═════════ CONTACT ═════════ -->
-<section class="section contact" id="contact">
-  <div class="wrap">
-    <header class="sec-head" data-reveal>
-      <span class="sec-num mono">(06)</span>
-      <h2 class="sec-title">Contact</h2>
-    </header>
-
-    <h3 class="contact-big" data-reveal>
-      Let’s build something <span class="serif">precise.</span>
-    </h3>
-
-    <div class="contact-grid">
-      <div class="contact-side" data-reveal>
-        <p class="muted">Research collaborations, embedded-systems roles, or a conversation about THz imaging — my inbox is open.</p>
-        <div class="email-row">
-          <a class="email-link" href="mailto:yvashishtha04@gmail.com">yvashishtha04@gmail.com</a>
-          <button class="icon-btn" id="copy-email" aria-label="Copy email address" data-email="yvashishtha04@gmail.com">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
-          </button>
-          <span class="copied mono" id="copied" role="status"></span>
-        </div>
-        <ul class="socials">
-          <li><a href="https://www.linkedin.com/in/yavkrit-vashishtha-50819b286" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/Yavkrit" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
-          <li><a href="assets/resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </div>
-
-      <form class="form" id="contact-form" novalidate data-reveal>
-        <div class="field">
-          <input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required>
-          <label for="f-name">Your name</label>
-        </div>
-        <div class="field">
-          <input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required>
-          <label for="f-email">Email address</label>
-        </div>
-        <div class="field">
-          <input id="f-subject" name="subject" type="text" placeholder=" ">
-          <label for="f-subject">Subject <span class="dim">(optional)</span></label>
-        </div>
-        <div class="field">
-          <textarea id="f-message" name="message" rows="5" placeholder=" " required></textarea>
-          <label for="f-message">Message</label>
-        </div>
-        <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit" class="btn btn-accent btn-wide" id="f-submit">
-          <span class="lbl">Send message</span><span aria-hidden="true">→</span>
-        </button>
-        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
-      </form>
-    </div>
+    <nav class="room-cards" aria-label="Rooms">
+      <a class="room-card" href="/journey" data-walk data-fx="54.5" data-fy="31" data-reveal style="--d:0.00s"><span class="room-card-img" style="--fx:54.5%;--fy:31%" aria-hidden="true"></span><span class="room-card-n mono">Room 01 · The desk</span><b>Journey</b><span class="room-card-d">Who I am and how I got here: SMT lines, camera firmware, the lab.</span></a>
+      <a class="room-card" href="/work" data-walk data-fx="14.5" data-fy="47" data-reveal style="--d:0.07s"><span class="room-card-img" style="--fx:14.5%;--fy:47%" aria-hidden="true"></span><span class="room-card-n mono">Room 02 · The camera shelf</span><b>Work</b><span class="room-card-d">Case studies: THz imaging, a self-built Li-Fi system, IP-camera firmware.</span></a>
+      <a class="room-card" href="/research" data-walk data-fx="40.5" data-fy="82" data-reveal style="--d:0.14s"><span class="room-card-img" style="--fx:40.5%;--fy:82%" aria-hidden="true"></span><span class="room-card-n mono">Room 03 · The laptop</span><b>Research</b><span class="room-card-d">AI-assisted sub-THz imaging, from raw frames to a hydration map.</span></a>
+      <a class="room-card" href="/skills" data-walk data-fx="63" data-fy="82" data-reveal style="--d:0.21s"><span class="room-card-img" style="--fx:63%;--fy:82%" aria-hidden="true"></span><span class="room-card-n mono">Room 04 · The bookstack</span><b>Skills</b><span class="room-card-d">The toolkit, from register maps to model weights, plus certificates.</span></a>
+      <a class="room-card" href="/contact" data-walk data-fx="81" data-fy="33" data-reveal style="--d:0.28s"><span class="room-card-img" style="--fx:81%;--fy:33%" aria-hidden="true"></span><span class="room-card-n mono">Room 05 · The lamp</span><b>Contact</b><span class="room-card-d">Collaborations, roles or a question about THz imaging.</span></a>
+    </nav>
   </div>
 </section>
 
@@ -328,12 +178,12 @@
 <footer class="footer">
   <div class="wrap footer-inner">
     <span class="footer-name">Yavkrit Vashishtha</span>
+    <span class="mono dim"><a href="https://www.linkedin.com/in/yavkrit-vashishtha-50819b286" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/Yavkrit" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:yvashishtha04@gmail.com">Email</a></span>
     <span class="mono dim">© <span id="year">2026</span> · Designed &amp; engineered with care</span>
     <a href="#top" class="mono to-top">Back to top ↑</a>
   </div>
 </footer>
 
-<!-- Case-study dialog -->
 <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
   <div class="sheet-inner">
     <button class="sheet-close icon-btn" id="sheet-close" aria-label="Close case study">
@@ -343,7 +193,10 @@
   </div>
 </dialog>
 
-<script src="data/portfolio-data.js"></script>
-<script src="js/v2.js" defer></script>
+<div class="walk-veil" aria-hidden="true"><span class="mono" id="walk-label"></span></div>
+
+<script src="/data/portfolio-data.js"></script>
+<script src="/js/v2.js" defer></script>
+<script src="/js/tour.js" defer></script>
 </body>
 </html>
