@@ -614,3 +614,7 @@ body.sheet-open { overflow: hidden; }
   .nav, .menu, .progress, .hero-wave, .film, .form, .marquee, .scroll-cue { display: none !important; }
   .js [data-reveal], .js .hero-title .line > span, .js .hero-meta, .js .hero-copy, .js .scan { opacity: 1 !important; transform: none !important; }
 }
+
+/* official portrait: square, never cropped into a tall strip */
+.about-photo--square { max-width: 380px; }
+.about-photo--square img { aspect-ratio: 1 / 1; object-position: 50% 40%; }
