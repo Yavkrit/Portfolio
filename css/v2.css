@@ -617,4 +617,4 @@ body.sheet-open { overflow: hidden; }
 
 /* official portrait: square, never cropped into a tall strip */
 .about-photo--square { max-width: 380px; }
-.about-photo--square img { aspect-ratio: 1 / 1; object-position: 50% 40%; }
+.about-photo--square img { aspect-ratio: 1 / 1; height: auto; object-position: 50% 40%; }
