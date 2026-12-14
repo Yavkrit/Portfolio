@@ -10,7 +10,7 @@ Content itself is rendered by js/v2.js from data/portfolio-data.js.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://www.yavkrit.in"
+SITE = "https://yavkritportfolio.site"
 EMAIL = "yvashishtha04@gmail.com"
 
 # Rooms on the studio scene (positions are % of the 16:9 frame).
